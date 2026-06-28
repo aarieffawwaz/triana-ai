@@ -1,0 +1,5 @@
+.env
+triana-api.exe
+/tmp
+.vercel
+.env*
